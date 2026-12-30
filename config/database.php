@@ -10,7 +10,7 @@ define('DB_HOST', getenv('DB_HOST') ?: 'ep0ude.h.filess.io');
 define('DB_PORT', getenv('DB_PORT') ?: '3307');
 define('DB_NAME', getenv('DB_NAME') ?: 'smknaufalnet_fellowpale');
 define('DB_USER', getenv('DB_USER') ?: 'smknaufalnet_fellowpale');
-define('DB_PASS', getenv('DB_PASS') ?: '30af5820220f60aaf4b66d48d37e2ff53fedf054');
+define('DB_PASS', getenv('DB_PASS') ?: 'Lupalagi09@12');
 define('DB_CHARSET', 'utf8mb4');
 
 /**
