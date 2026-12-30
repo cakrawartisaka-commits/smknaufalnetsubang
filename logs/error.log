@@ -1,0 +1,47 @@
+[30-Dec-2026 08:28:06 Asia/Jakarta] [DB_ERROR] SQLSTATE[HY000] [1049] Unknown database 'sma_nusantara_cendekia'
+[30-Dec-2026 08:28:06 Asia/Jakarta] [API_PUBLIC] Koneksi database gagal. Periksa konfigurasi config/database.php.
+[30-Dec-2026 08:28:18 Asia/Jakarta] [DB_ERROR] SQLSTATE[HY000] [1049] Unknown database 'sma_nusantara_cendekia'
+[30-Dec-2026 08:34:21 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:36 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:38 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:40 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:41 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:41 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:42 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:43 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:43 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:44 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:44 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:44 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:44 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:45 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:45 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:46 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:48 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:48 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:49 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:50 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:50 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:50 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:51 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:51 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:52 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:52 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:52 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:52 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:53 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:53 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:34:54 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:36:30 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:36:32 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:36:32 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:36:34 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:36:38 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:36:41 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:37:24 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:37:28 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:37:31 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:37:32 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:37:33 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:37:34 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12
+[30-Dec-2026 08:37:52 Asia/Jakarta] PHP Parse error:  syntax error, unexpected identifier "DB_USER", expecting ")" in C:\xampp\htdocs\sekolah\config\database.php on line 12

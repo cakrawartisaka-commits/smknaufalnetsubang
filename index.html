@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SMA Nusantara Cendekia — Sekolah menengah atas unggulan berakreditasi A dengan kurikulum merdeka, fasilitas modern, dan pembinaan karakter berdaya saing global." />
+  <title>SMA Nusantara Cendekia — Unggul, Berkarakter &amp; Berwawasan Global</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="assets/crest.svg" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <!-- Skip Link -->
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <!-- Top Utility Bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__info">
+        <span>Tahun Ajaran 2026/2027</span>
+        <span class="topbar__dot" aria-hidden="true"></span>
+        <span>Akreditasi A (Unggul)</span>
+        <span class="topbar__dot hide-sm" aria-hidden="true"></span>
+        <span class="hide-sm">NPSN: 20108842</span>
+      </div>
+      <div class="topbar__actions">
+        <a href="tel:+62215550192" class="topbar__link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          (021) 555-0192
+        </a>
+        <a href="mailto:info@nusantaracendekia.sch.id" class="topbar__link hide-sm">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          info@nusantaracendekia.sch.id
+        </a>
+        <button type="button" class="topbar__portal" data-open-portal>
+          Portal Akademik
+        </button>
+        <a href="admin/login.php" class="topbar__link hide-sm">Admin</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav__inner">
+      <a href="#beranda" class="brand" aria-label="Beranda SMA Nusantara Cendekia">
+        <img src="assets/crest.svg" alt="Lambang SMA Nusantara Cendekia" class="brand__crest" width="44" height="44" />
+        <span class="brand__text">
+          <span class="brand__name">Nusantara Cendekia</span>
+          <span class="brand__sub">Sekolah Menengah Atas Unggulan</span>
+        </span>
+      </a>
+
+      <nav class="nav__links" aria-label="Navigasi utama">
+        <a href="#profil">Profil</a>
+        <a href="#program">Program</a>
+        <a href="#fasilitas">Fasilitas</a>
+        <a href="#prestasi">Prestasi</a>
+        <a href="#guru">Pendidik</a>
+        <a href="#berita">Berita</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <div class="nav__cta">
+        <a href="#ppdb" class="btn btn--gold btn--sm">Daftar PPDB</a>
+        <button type="button" class="nav__toggle" id="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Menu seluler" aria-hidden="true">
+    <div class="mobile-drawer__head">
+      <div class="brand">
+        <img src="assets/crest.svg" alt="" class="brand__crest" width="36" height="36" />
+        <span class="brand__name" style="color:#fff;font-size:1.05rem;">Nusantara Cendekia</span>
+      </div>
+      <button type="button" class="icon-btn icon-btn--light" id="drawer-close" aria-label="Tutup menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-drawer__nav">
+      <a href="#profil">Profil &amp; Sambutan</a>
+      <a href="#program">Program Akademik</a>
+      <a href="#fasilitas">Fasilitas Kampus</a>
+      <a href="#prestasi">Prestasi &amp; Alumni</a>
+      <a href="#guru">Tenaga Pendidik</a>
+      <a href="#berita">Berita &amp; Agenda</a>
+      <a href="#galeri">Galeri Sekolah</a>
+      <a href="#ppdb">PPDB Online 2026/2027</a>
+      <a href="#kontak">Kontak &amp; Lokasi</a>
+    </nav>
+    <div class="mobile-drawer__foot">
+      <button type="button" class="btn btn--outline-light btn--block" data-open-portal>Buka Portal Akademik</button>
+      <a href="#ppdb" class="btn btn--gold btn--block">Daftar PPDB Sekarang</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="beranda">
+      <div class="hero__media" aria-hidden="true">
+        <img src="assets/hero-campus.jpg" alt="" class="hero__img" id="hero-img" />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__badge reveal">
+          <span class="hero__badge-dot"></span>
+          Penerimaan Peserta Didik Baru 2026/2027 Telah Dibuka
+        </div>
+        <h1 class="hero__title reveal">
+          Membentuk Generasi <em>Berilmu</em>, Berkarakter &amp; Berdaya Saing Global
+        </h1>
+        <p class="hero__subtitle reveal">
+          Lingkungan belajar inspiratif dengan Kurikulum Merdeka terintegrasi riset, pembinaan karakter luhur, dan fasilitas modern untuk mengantar siswa menuju perguruan tinggi terbaik dunia.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#ppdb" class="btn btn--gold btn--lg">Daftar PPDB Online</a>
+          <a href="#profil" class="btn btn--outline-light btn--lg">Jelajahi Profil Sekolah</a>
+          <button type="button" class="btn btn--ghost-light btn--lg" data-open-portal>
+            Cek Status / Portal
+          </button>
+        </div>
+
+        <div class="hero__stats reveal" role="list" aria-label="Statistik sekolah">
+          <div class="stat" role="listitem">
+            <span class="stat__value" data-count="1240">1.240</span>
+            <span class="stat__label">Siswa Aktif</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat__value" data-count="96" data-suffix="%">96%</span>
+            <span class="stat__label">Lolos PTN &amp; Kampus Global</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat__value" data-count="84">84</span>
+            <span class="stat__label">Pendidik Bersertifikat</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat__value" data-count="148" data-suffix="+">148+</span>
+            <span class="stat__label">Prestasi Nasional &amp; Dunia</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pillars Strip -->
+    <section class="pillars" aria-label="Nilai utama sekolah">
+      <div class="container pillars__grid">
+        <article class="pillar reveal">
+          <div class="pillar__icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <div>
+            <h3>Akademik Unggul</h3>
+            <p>Pembelajaran berbasis riset, literasi digital, dan pendampingan olimpiade terstruktur.</p>
+          </div>
+        </article>
+        <article class="pillar reveal">
+          <div class="pillar__icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <h3>Karakter Luhur</h3>
+            <p>Integritas, kepemimpinan, empati, dan budaya saling menghormati dalam keseharian.</p>
+          </div>
+        </article>
+        <article class="pillar reveal">
+          <div class="pillar__icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <div>
+            <h3>Wawasan Global</h3>
+            <p>Program bilingual, pertukaran pelajar, dan kolaborasi proyek lintas negara.</p>
+          </div>
+        </article>
+        <article class="pillar reveal">
+          <div class="pillar__icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+          </div>
+          <div>
+            <h3>Kreativitas &amp; Inovasi</h3>
+            <p>Ekosistem seni, teknologi, kewirausahaan, dan 28 ekstrakurikuler aktif.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About & Principal Message -->
+    <section class="section" id="profil">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <div class="portrait-frame">
+            <img src="assets/principal.jpg" alt="Dr. H. Hendra Wijaya, M.Pd., Kepala SMA Nusantara Cendekia" loading="lazy" />
+            <div class="portrait-frame__accent" aria-hidden="true"></div>
+          </div>
+          <div class="principal-card">
+            <span class="principal-card__eyebrow">Didirikan Sejak 1988</span>
+            <strong>Dr. H. Hendra Wijaya, M.Pd.</strong>
+            <span>Kepala Sekolah</span>
+          </div>
+        </div>
+
+        <div class="about__body reveal">
+          <span class="eyebrow">Profil &amp; Sambutan Kepala Sekolah</span>
+          <h2 class="section-title">Merawat Tradisi Akademik, Menyiapkan Pemimpin Masa Depan</h2>
+          <blockquote class="quote">
+            “Pendidikan sejati bukan hanya mengisi pikiran dengan pengetahuan, melainkan menyalakan rasa ingin tahu, menguatkan nurani, dan membekali setiap siswa agar siap memberi manfaat nyata bagi bangsa.”
+          </blockquote>
+          <p class="section-lead">
+            Selama lebih dari tiga dekade, SMA Nusantara Cendekia konsisten menghadirkan ruang belajar yang hangat, disiplin, dan adaptif terhadap perkembangan zaman. Dengan rasio guru-siswa 1:15, setiap peserta didik mendapatkan perhatian personal untuk mengembangkan potensi akademik maupun bakat non-akademiknya.
+          </p>
+
+          <div class="vision-grid">
+            <div class="vision-card">
+              <h3>Visi Kami</h3>
+              <p>Menjadi lembaga pendidikan menengah rujukan yang melahirkan insan cerdas, berintegritas, kreatif, dan berdaya saing internasional berlandaskan nilai luhur bangsa.</p>
+            </div>
+            <div class="vision-card">
+              <h3>Misi Utama</h3>
+              <ul>
+                <li>Menyelenggarakan pembelajaran aktif, kolaboratif, dan berbasis riset.</li>
+                <li>Menumbuhkan budaya literasi, disiplin, dan kepedulian sosial.</li>
+                <li>Mengoptimalkan teknologi pendidikan dan jejaring kampus global.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about__meta">
+            <div>
+              <strong>38 Tahun</strong>
+              <span>Pengabdian Pendidikan</span>
+            </div>
+            <div>
+              <strong>1 : 15</strong>
+              <span>Rasio Guru &amp; Siswa</span>
+            </div>
+            <div>
+              <strong>28 Klub</strong>
+              <span>Ekstrakurikuler Aktif</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Programs -->
+    <section class="section section--tinted" id="program">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Program Akademik</span>
+          <h2 class="section-title">Jalur Peminatan Terintegrasi Kurikulum Merdeka</h2>
+          <p class="section-lead">Dirancang fleksibel sesuai minat, bakat, dan rencana studi lanjut siswa di perguruan tinggi dalam maupun luar negeri.</p>
+        </div>
+
+        <div class="programs-grid">
+          <article class="program-card reveal">
+            <span class="program-card__tag">Riset &amp; Sains</span>
+            <h3>Sains, Teknologi &amp; Rekayasa (STEM)</h3>
+            <p>Pendalaman matematika lanjut, fisika, kimia, biologi molekuler, robotika, dan pemrograman dasar berbasis proyek laboratorium.</p>
+            <ul class="check-list">
+              <li>Kelas Riset &amp; Karya Ilmiah Remaja</li>
+              <li>Klinik Olimpiade OSN &amp; Robotik</li>
+              <li>Persiapan Kedokteran, Teknik &amp; Ilmu Komputer</li>
+            </ul>
+            <a href="#ppdb" class="text-link">Pilih di PPDB <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="program-card reveal">
+            <span class="program-card__tag">Sosial &amp; Ekonomi</span>
+            <h3>Ekonomi, Hukum &amp; Humaniora</h3>
+            <p>Mengasah kemampuan berpikir kritis, analisis kebijakan publik, literasi finansial, kewirausahaan, dan kepemimpinan organisasi.</p>
+            <ul class="check-list">
+              <li>Simulasi Bisnis &amp; Inkubator Startup Siswa</li>
+              <li>Model United Nations &amp; Debat Publik</li>
+              <li>Persiapan Ekonomi, Hukum, HI &amp; Psikologi</li>
+            </ul>
+            <a href="#ppdb" class="text-link">Pilih di PPDB <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="program-card reveal">
+            <span class="program-card__tag">Global &amp; Budaya</span>
+            <h3>Bahasa, Diplomasi &amp; Seni Kreatif</h3>
+            <p>Penguatan Bahasa Inggris akademik, bahasa asing pilihan (Jepang, Jerman, Mandarin), jurnalistik digital, musik, dan desain visual.</p>
+            <ul class="check-list">
+              <li>Persiapan Sertifikasi IELTS &amp; JLPT</li>
+              <li>Studio Multimedia &amp; Produksi Film Pendek</li>
+              <li>Pertukaran Pelajar &amp; Festival Budaya</li>
+            </ul>
+            <a href="#ppdb" class="text-link">Pilih di PPDB <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="program-card program-card--featured reveal">
+            <span class="program-card__tag program-card__tag--gold">Program Unggulan</span>
+            <h3>Bilingual Global Scholars</h3>
+            <p>Kelas akselerasi berstandar internasional dengan pengantar dwibahasa Indonesia–Inggris, mentoring beasiswa, dan kolaborasi sekolah mitra.</p>
+            <ul class="check-list">
+              <li>Kunjungan Kampus &amp; Guest Lecture Internasional</li>
+              <li>Bimbingan Portofolio &amp; Esai Beasiswa</li>
+              <li>Sertifikasi Literasi Digital &amp; Bahasa Asing</li>
+            </ul>
+            <a href="#ppdb" class="text-link text-link--gold">Konsultasi Jalur <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facilities -->
+    <section class="section" id="fasilitas">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <span class="eyebrow">Fasilitas Kampus</span>
+            <h2 class="section-title">Ruang Belajar Modern &amp; Nyaman</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter fasilitas">
+            <button type="button" class="filter-btn is-active" data-facility-filter="all" role="tab" aria-selected="true">Semua</button>
+            <button type="button" class="filter-btn" data-facility-filter="akademik" role="tab" aria-selected="false">Akademik</button>
+            <button type="button" class="filter-btn" data-facility-filter="seni" role="tab" aria-selected="false">Seni &amp; Aula</button>
+            <button type="button" class="filter-btn" data-facility-filter="olahraga" role="tab" aria-selected="false">Olahraga</button>
+          </div>
+        </div>
+
+        <div class="facilities-grid" id="facilities-grid"></div>
+      </div>
+    </section>
+
+    <!-- Achievements & Alumni -->
+    <section class="section section--navy" id="prestasi">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <span class="eyebrow eyebrow--gold">Prestasi &amp; Alumni</span>
+            <h2 class="section-title section-title--light">Jejak Keunggulan Siswa Kami</h2>
+          </div>
+          <div class="filter-bar filter-bar--dark" role="tablist" aria-label="Filter prestasi">
+            <button type="button" class="filter-btn is-active" data-achievement-filter="all" role="tab" aria-selected="true">Semua</button>
+            <button type="button" class="filter-btn" data-achievement-filter="akademik" role="tab" aria-selected="false">Akademik</button>
+            <button type="button" class="filter-btn" data-achievement-filter="teknologi" role="tab" aria-selected="false">Teknologi</button>
+            <button type="button" class="filter-btn" data-achievement-filter="seni" role="tab" aria-selected="false">Seni &amp; Debat</button>
+            <button type="button" class="filter-btn" data-achievement-filter="olahraga" role="tab" aria-selected="false">Olahraga</button>
+          </div>
+        </div>
+
+        <div class="achievements-grid" id="achievements-grid"></div>
+
+        <div class="alumni-strip reveal">
+          <div class="alumni-strip__label">Lulusan Kami Melanjutkan Studi Di</div>
+          <div class="alumni-strip__list">
+            <span>UI</span>
+            <span>ITB</span>
+            <span>UGM</span>
+            <span>ITS</span>
+            <span>UNPAD</span>
+            <span>NUS Singapore</span>
+            <span>University of Melbourne</span>
+            <span>TU Delft</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faculty / Teachers -->
+    <section class="section" id="guru">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <span class="eyebrow">Tenaga Pendidik</span>
+            <h2 class="section-title">Guru Berdedikasi &amp; Berpengalaman</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter bidang guru">
+            <button type="button" class="filter-btn is-active" data-teacher-filter="all" role="tab" aria-selected="true">Semua</button>
+            <button type="button" class="filter-btn" data-teacher-filter="Sains & Tech" role="tab" aria-selected="false">Sains &amp; Tech</button>
+            <button type="button" class="filter-btn" data-teacher-filter="Sosial" role="tab" aria-selected="false">Sosial</button>
+            <button type="button" class="filter-btn" data-teacher-filter="Bahasa & Seni" role="tab" aria-selected="false">Bahasa &amp; Seni</button>
+          </div>
+        </div>
+
+        <div class="teachers-grid" id="teachers-grid"></div>
+      </div>
+    </section>
+
+    <!-- News & Events -->
+    <section class="section section--tinted" id="berita">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Berita &amp; Agenda</span>
+          <h2 class="section-title">Kabar Terbaru dari Kampus</h2>
+          <p class="section-lead">Ikuti informasi kegiatan akademik, pencapaian siswa, pengumuman penting, dan jadwal acara mendatang.</p>
+        </div>
+
+        <div class="news-layout">
+          <div class="news-grid" id="news-grid"></div>
+          <aside class="agenda-panel reveal" aria-label="Agenda mendatang">
+            <div class="agenda-panel__head">
+              <h3>Agenda Mendatang</h3>
+              <span class="badge">2027</span>
+            </div>
+            <ul class="agenda-list" id="agenda-list"></ul>
+            <button type="button" class="btn btn--outline-navy btn--block" data-open-portal data-portal-tab="kalender">
+              Lihat Kalender Akademik
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section" id="galeri">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Galeri Sekolah</span>
+          <h2 class="section-title">Momen &amp; Kehidupan Kampus</h2>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- PPDB Online -->
+    <section class="section section--ppdb" id="ppdb">
+      <div class="container ppdb-layout">
+        <div class="ppdb-info reveal">
+          <span class="eyebrow eyebrow--gold">PPDB Online 2026/2027</span>
+          <h2 class="section-title section-title--light">Bergabung Menjadi Bagian dari Keluarga Nusantara Cendekia</h2>
+          <p class="section-lead section-lead--light">
+            Lengkapi formulir pendaftaran daring di samping untuk mendapatkan nomor registrasi resmi dan bukti pendaftaran yang dapat langsung dicetak.
+          </p>
+
+          <ol class="timeline">
+            <li>
+              <span class="timeline__num">01</span>
+              <div>
+                <strong>Pendaftaran &amp; Unggah Data</strong>
+                <span>1 – 31 Januari 2027 (Gelombang I &amp; Jalur Prestasi)</span>
+              </div>
+            </li>
+            <li>
+              <span class="timeline__num">02</span>
+              <div>
+                <strong>Asesmen Diagnostik &amp; Wawancara</strong>
+                <span>6 – 8 Februari 2027 di Kampus Utama</span>
+              </div>
+            </li>
+            <li>
+              <span class="timeline__num">03</span>
+              <div>
+                <strong>Pengumuman Hasil Seleksi</strong>
+                <span>15 Februari 2027 melalui Portal Akademik</span>
+              </div>
+            </li>
+            <li>
+              <span class="timeline__num">04</span>
+              <div>
+                <strong>Daftar Ulang &amp; Orientasi Siswa</strong>
+                <span>17 – 22 Februari 2027</span>
+              </div>
+            </li>
+          </ol>
+
+          <div class="ppdb-info__foot">
+            <button type="button" class="btn btn--outline-light" data-open-portal data-portal-tab="cek-ppdb">
+              Sudah Daftar? Cek Status PPDB
+            </button>
+          </div>
+        </div>
+
+        <div class="ppdb-card reveal">
+          <div class="ppdb-card__head">
+            <h3>Formulir Pendaftaran Siswa Baru</h3>
+            <p>Terintegrasi database MySQL saat dijalankan di XAMPP/hosting, atau simulasi lokal bila dibuka offline.</p>
+          </div>
+          <form id="ppdb-form" novalidate enctype="multipart/form-data">
+            <div class="form-grid">
+              <div class="form-field form-field--full">
+                <label for="ppdb-name">Nama Lengkap Calon Siswa *</label>
+                <input type="text" id="ppdb-name" name="name" placeholder="Contoh: Nadia Putri Maharani" required />
+                <small class="form-error"></small>
+              </div>
+              <div class="form-field">
+                <label for="ppdb-nisn">NISN (10 digit) *</label>
+                <input type="text" id="ppdb-nisn" name="nisn" inputmode="numeric" maxlength="10" placeholder="0081234567" required />
+                <small class="form-error"></small>
+              </div>
+              <div class="form-field">
+                <label for="ppdb-school">Asal Sekolah (SMP/MTs) *</label>
+                <input type="text" id="ppdb-school" name="school" placeholder="SMP Negeri 5 Jakarta" required />
+                <small class="form-error"></small>
+              </div>
+              <div class="form-field">
+                <label for="ppdb-track">Jalur Pendaftaran *</label>
+                <select id="ppdb-track" name="track" required>
+                  <option value="">Pilih jalur...</option>
+                  <option value="Reguler Akademik">Reguler Akademik</option>
+                  <option value="Prestasi Akademik / Non-Akademik">Prestasi Akademik / Non-Akademik</option>
+                  <option value="Beasiswa Nusantara">Beasiswa Nusantara</option>
+                </select>
+                <small class="form-error"></small>
+              </div>
+              <div class="form-field">
+                <label for="ppdb-program">Peminatan Utama *</label>
+                <select id="ppdb-program" name="program" required>
+                  <option value="">Pilih peminatan...</option>
+                  <option value="STEM (Sains & Rekayasa)">STEM (Sains &amp; Rekayasa)</option>
+                  <option value="Ekonomi, Hukum & Humaniora">Ekonomi, Hukum &amp; Humaniora</option>
+                  <option value="Bahasa, Diplomasi & Seni">Bahasa, Diplomasi &amp; Seni</option>
+                  <option value="Bilingual Global Scholars">Bilingual Global Scholars</option>
+                </select>
+                <small class="form-error"></small>
+              </div>
+              <div class="form-field">
+                <label for="ppdb-parent">Nama Orang Tua / Wali *</label>
+                <input type="text" id="ppdb-parent" name="parent" placeholder="Nama lengkap wali" required />
+                <small class="form-error"></small>
+              </div>
+              <div class="form-field">
+                <label for="ppdb-phone">No. WhatsApp Aktif *</label>
+                <input type="tel" id="ppdb-phone" name="phone" placeholder="081234567890" required />
+                <small class="form-error"></small>
+              </div>
+              <div class="form-field form-field--full">
+                <label for="ppdb-email">Alamat Email *</label>
+                <input type="email" id="ppdb-email" name="email" placeholder="nama@email.com" required />
+                <small class="form-error"></small>
+              </div>
+              <div class="form-field form-field--full">
+                <label for="ppdb-notes">Catatan Prestasi / Minat (Opsional)</label>
+                <textarea id="ppdb-notes" name="notes" rows="2" placeholder="Misal: Juara 2 OSN Matematika Kabupaten 2026"></textarea>
+              </div>
+              <div class="form-field">
+                <label for="ppdb-doc-type">Jenis Berkas (Opsional)</label>
+                <select id="ppdb-doc-type" name="doc_type">
+                  <option value="rapor">Rapor Semester 1–5</option>
+                  <option value="ijazah_skl">Ijazah / SKL</option>
+                  <option value="kartu_keluarga">Kartu Keluarga</option>
+                  <option value="sertifikat_prestasi">Sertifikat Prestasi</option>
+                  <option value="pas_foto">Pas Foto</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="ppdb-document">Unggah Berkas (PDF/JPG/PNG, maks 4 MB)</label>
+                <input type="file" id="ppdb-document" name="document" accept=".pdf,image/jpeg,image/png" />
+              </div>
+            </div>
+            <label class="checkbox-row">
+              <input type="checkbox" id="ppdb-agree" required />
+              <span>Saya menyatakan bahwa data yang diisi adalah benar dan bersedia mengikuti ketentuan seleksi.</span>
+            </label>
+            <button type="submit" class="btn btn--gold btn--lg btn--block">
+              Kirim Pendaftaran &amp; Terbitkan Bukti
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="kontak">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="eyebrow">Kontak &amp; Kunjungan</span>
+          <h2 class="section-title">Kami Siap Membantu Anda</h2>
+          <p class="section-lead">Jadwalkan tur kampus bersama tim admisi atau kirimkan pertanyaan seputar kurikulum, beasiswa, dan pendaftaran.</p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-item__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Alamat Kampus</strong>
+                <p>Jl. Pendidikan Raya No. 88, Kebayoran Baru, Jakarta Selatan 12130</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <strong>Jam Layanan Administrasi</strong>
+                <p>Senin – Jumat: 07.00 – 15.30 WIB &nbsp;|&nbsp; Sabtu: 08.00 – 12.00 WIB</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <strong>Telepon &amp; Email</strong>
+                <p>(021) 555-0192 &nbsp;|&nbsp; info@nusantaracendekia.sch.id</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="campus-map-card" aria-label="Ilustrasi lokasi kampus">
+            <div class="campus-map-card__pin" aria-hidden="true"></div>
+            <div>
+              <strong>Kampus Utama — Kebayoran Baru</strong>
+              <span>Akses 8 menit dari Stasiun MRT Blok M &amp; Halte TransJakarta</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card reveal">
+          <h3>Kirim Pesan</h3>
+          <p>Tim humas kami membalas pesan maksimal 1×24 jam pada hari kerja.</p>
+          <form id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="contact-name">Nama Lengkap *</label>
+              <input type="text" id="contact-name" required placeholder="Nama Anda" />
+            </div>
+            <div class="form-field">
+              <label for="contact-email">Email *</label>
+              <input type="email" id="contact-email" required placeholder="email@domain.com" />
+            </div>
+            <div class="form-field">
+              <label for="contact-topic">Topik</label>
+              <select id="contact-topic">
+                <option>Informasi PPDB &amp; Beasiswa</option>
+                <option>Jadwal Kunjungan Kampus</option>
+                <option>Akademik &amp; Kurikulum</option>
+                <option>Kerja Sama &amp; Media</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="contact-message">Pesan *</label>
+              <textarea id="contact-message" rows="4" required placeholder="Tulis pertanyaan atau kebutuhan Anda..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--navy btn--lg btn--block">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="brand">
+          <img src="assets/crest.svg" alt="Lambang SMA Nusantara Cendekia" class="brand__crest" width="44" height="44" />
+          <span class="brand__text">
+            <span class="brand__name" style="color:#fff;">Nusantara Cendekia</span>
+            <span class="brand__sub" style="color:rgba(255,255,255,0.68);">SMA Unggulan • Akreditasi A</span>
+          </span>
+        </div>
+        <p>Mendidik dengan hati, menumbuhkan nalar kritis, dan membentuk karakter mulia untuk generasi penerus Indonesia yang mendunia.</p>
+      </div>
+
+      <div>
+        <h4>Navigasi</h4>
+        <ul class="footer__links">
+          <li><a href="#profil">Profil &amp; Sambutan</a></li>
+          <li><a href="#program">Program Akademik</a></li>
+          <li><a href="#fasilitas">Fasilitas Kampus</a></li>
+          <li><a href="#prestasi">Prestasi &amp; Alumni</a></li>
+          <li><a href="#guru">Tenaga Pendidik</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Layanan</h4>
+        <ul class="footer__links">
+          <li><a href="#ppdb">PPDB Online 2026/2027</a></li>
+          <li><button type="button" class="link-like" data-open-portal data-portal-tab="jadwal">Jadwal Pelajaran</button></li>
+          <li><button type="button" class="link-like" data-open-portal data-portal-tab="kalender">Kalender Akademik</button></li>
+          <li><button type="button" class="link-like" data-open-portal data-portal-tab="cek-ppdb">Cek Status PPDB</button></li>
+          <li><a href="admin/login.php">Panel Administrator</a></li>
+          <li><a href="#kontak">Kunjungan Kampus</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Buletin Bulanan</h4>
+        <p class="footer__note">Dapatkan rangkuman prestasi, berita kampus, dan pengumuman penting langsung di email Anda.</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Alamat email Anda" aria-label="Alamat email untuk buletin" required />
+          <button type="submit" class="btn btn--gold btn--sm">Langganan</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <span>© 2026 SMA Nusantara Cendekia. Seluruh hak cipta dilindungi.</span>
+      <span>NPSN 20108842 • Kurikulum Merdeka • Sekolah Ramah Anak</span>
+    </div>
+  </footer>
+
+  <!-- Article Reader Modal -->
+  <div class="modal" id="article-modal" role="dialog" aria-modal="true" aria-labelledby="article-modal-title" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel modal__panel--lg">
+      <button type="button" class="modal__close" data-close-modal aria-label="Tutup artikel">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div id="article-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Pratinjau foto galeri" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="lightbox">
+      <button type="button" class="modal__close lightbox__close" data-close-modal aria-label="Tutup pratinjau">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Foto sebelumnya">‹</button>
+      <figure class="lightbox__figure">
+        <img id="lightbox-img" src="" alt="" />
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+      <button type="button" class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Foto berikutnya">›</button>
+    </div>
+  </div>
+
+  <!-- PPDB Receipt Modal -->
+  <div class="modal" id="receipt-modal" role="dialog" aria-modal="true" aria-labelledby="receipt-title" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel modal__panel--md">
+      <button type="button" class="modal__close no-print" data-close-modal aria-label="Tutup bukti pendaftaran">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div id="receipt-body"></div>
+      <div class="modal__actions no-print">
+        <button type="button" class="btn btn--navy" id="print-receipt-btn">Cetak Bukti Pendaftaran</button>
+        <button type="button" class="btn btn--outline-navy" data-close-modal>Selesai</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Academic Portal Modal -->
+  <div class="modal" id="portal-modal" role="dialog" aria-modal="true" aria-labelledby="portal-title" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel modal__panel--lg">
+      <button type="button" class="modal__close" data-close-modal aria-label="Tutup portal akademik">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="portal-head">
+        <span class="eyebrow">Portal Akademik</span>
+        <h3 id="portal-title">Layanan Terpadu Siswa &amp; Calon Siswa</h3>
+      </div>
+      <div class="portal-tabs" role="tablist">
+        <button type="button" class="portal-tab is-active" data-tab-target="jadwal" role="tab">Jadwal Pelajaran</button>
+        <button type="button" class="portal-tab" data-tab-target="kalender" role="tab">Kalender Akademik</button>
+        <button type="button" class="portal-tab" data-tab-target="cek-ppdb" role="tab">Cek Status PPDB</button>
+      </div>
+      <div class="portal-pane is-active" data-pane="jadwal" id="portal-jadwal">
+        <div class="portal-toolbar">
+          <label for="class-select">Pilih Kelas:</label>
+          <select id="class-select">
+            <option value="X-STEM-1">X STEM 1</option>
+            <option value="XI-EKO-2">XI Ekonomi 2</option>
+            <option value="XII-BGS-1">XII Bilingual Global Scholars</option>
+          </select>
+        </div>
+        <div class="table-wrap" id="schedule-table-wrap"></div>
+      </div>
+      <div class="portal-pane" data-pane="kalender" id="portal-kalender"></div>
+      <div class="portal-pane" data-pane="cek-ppdb" id="portal-cek-ppdb">
+        <form id="ppdb-lookup-form" class="lookup-form">
+          <input type="text" id="ppdb-lookup-input" placeholder="Masukkan Nomor Registrasi atau NISN (mis. NC-2027-001)" required />
+          <button type="submit" class="btn btn--navy">Cari Data</button>
+        </form>
+        <div id="ppdb-lookup-result" class="lookup-result"></div>
+        <p class="hint-text">Contoh simulasi tersedia: coba ketik <code>NC-2027-001</code> atau nomor bukti dari pendaftaran Anda.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="app.js?v=3" defer></script>
+</body>
+</html>
